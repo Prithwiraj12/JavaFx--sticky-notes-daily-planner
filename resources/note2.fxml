@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.effect.ImageInput?>
+<?import javafx.scene.effect.InnerShadow?>
+<?import javafx.scene.effect.Light.Distant?>
+<?import javafx.scene.effect.Lighting?>
+<?import javafx.scene.effect.Shadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="284.0" prefWidth="443.0" style="-fx-background-color: #F4D03F;" xmlns="http://javafx.com/javafx/8.0.141" xmlns:fx="http://javafx.com/fxml/1" fx:controller="note2.controller">
+   <children>
+      <DatePicker fx:id="picker" layoutX="310.0" layoutY="33.0" prefHeight="25.0" prefWidth="96.0" style="-fx-background-color: #85929E;">
+         <effect>
+            <Lighting diffuseConstant="1.19" specularConstant="0.25" specularExponent="21.86" surfaceScale="2.44">
+               <bumpInput>
+                  <Shadow />
+               </bumpInput>
+               <light>
+                  <Light.Distant azimuth="36.62" color="#e4ff57" elevation="57.56" />
+               </light>
+            </Lighting>
+         </effect></DatePicker>
+      <TextArea fx:id="notes" layoutX="181.0" layoutY="62.0" prefHeight="222.0" prefWidth="225.0" style="-fx-background-color: #922B21;">
+         <effect>
+            <InnerShadow choke="0.56" color="#659024" height="31.38" radius="14.82" width="29.9" />
+         </effect>
+         <font>
+            <Font name="Comic Sans MS" size="18.0" />
+         </font>
+      </TextArea>
+      <Button layoutX="182.0" layoutY="33.0" mnemonicParsing="false" onAction="#updateNotes" style="-fx-background-color: #006400;" text="save" textFill="#ffef15">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font></Button>
+      <Label layoutX="424.0" layoutY="-5.0" onMouseClicked="#exit" prefHeight="39.0" prefWidth="16.0" text="X" textFill="#8a0404">
+         <font>
+            <Font name="Chewy" size="23.0" />
+         </font>
+      </Label>
+      <Button layoutX="414.0" layoutY="110.0" mnemonicParsing="false" onAction="#alarm" prefHeight="25.0" prefWidth="16.0" text="alarm">
+         <effect>
+            <ImageInput>
+               <source>
+                  <Image url="file:/E:/alarm.png" />
+               </source>
+            </ImageInput>
+         </effect></Button>
+      <Button fx:id="task" layoutX="3.0" layoutY="34.0" mnemonicParsing="false" onAction="#tasking" style="-fx-background-color: #006400;" text="add" textFill="#ede31f">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="410.0" layoutY="236.0" mnemonicParsing="false" onAction="#choose" prefHeight="25.0" prefWidth="16.0" text="power">
+         <effect>
+            <ImageInput>
+               <source>
+                  <Image url="file:/E:/pow_4_2_40.png" />
+               </source>
+            </ImageInput>
+         </effect></Button>
+      <Button layoutX="141.0" layoutY="34.0" mnemonicParsing="false" onAction="#delete_task" prefHeight="25.0" prefWidth="16.0" text="delete">
+         <effect>
+            <ImageInput>
+               <source>
+                  <Image url="file:/E:/del.png" />
+               </source>
+            </ImageInput>
+         </effect></Button>
+      <Label layoutX="5.0" layoutY="62.0" prefHeight="32.0" prefWidth="89.0" text="My To-Do:" />
+      <VBox fx:id="jaga" layoutX="4.0" layoutY="94.0" prefHeight="186.0" prefWidth="172.0" />
+   </children>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+</AnchorPane>
