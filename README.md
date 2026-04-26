@@ -1,4 +1,4 @@
-# Noton - JavaFX Note Manager
+# JavaFX Multithreading Note Manager
 
 ## Overview
 This is a JavaFX-based desktop application for managing date-wise notes.
